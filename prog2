@@ -1,0 +1,18 @@
+#!/bin/bash
+# Script: prog2 
+
+suma=0
+numeros_ingresados=""
+
+echo "Por favor, ingresa 10 números consecutivos:" 
+
+for i in {1..10}
+do
+    read -p "Número $i: " num
+    suma=$((suma + num))
+    numeros_ingresados="$numeros_ingresados $num"
+done
+
+echo "------------------------------------"
+echo "Los números ingresados son:$numeros_ingresados" [cite: 35]
+echo "La suma total de los números es: $suma" [cite: 35]

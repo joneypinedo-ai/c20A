@@ -1,0 +1,10 @@
+#!/bin/bash
+# Script: prog4 
+
+read -p "Ingrese la ruta o nombre del archivo a verificar: " archivo
+
+if [ -e "$archivo" ]; then
+    echo "Archivo existente" [cite: 45]
+else
+    echo "Archivo no existente" [cite: 45]
+fi

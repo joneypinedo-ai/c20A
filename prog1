@@ -1,0 +1,10 @@
+#!/bin/bash
+# Script: prog1 
+
+read -p "Ingresa tu edad: " edad
+
+if [ "$edad" -ge 18 ]; then
+    echo "Soy mayor de edad" [cite: 32]
+else
+    echo "Soy menor de edad" [cite: 32]
+fi

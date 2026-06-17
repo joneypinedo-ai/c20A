@@ -1,0 +1,38 @@
+#!/bin/bash
+# Script: prog3 
+
+while true; do [cite: 42]
+    echo "================================================="
+    echo "               MENÚ DE OPCIONES                  "
+    echo "================================================="
+    echo "1. Listar los paquetes con la palabra python" [cite: 38]
+    echo "2. ¿Cuántos archivos y carpetas tiene la carpeta /etc?" [cite: 39]
+    echo "3. Listar los usuarios creados en el sistema" [cite: 40]
+    echo "4. Salir" [cite: 41]
+    echo "================================================="
+    read -p "Seleccione una opción (1-4): " opcion
+    echo ""
+
+    case $opcion in
+        1)
+            echo "Buscando paquetes con la palabra 'python'..." [cite: 38]
+            dpkg -l | grep -i python [cite: 38]
+            ;;
+        2)
+            total=$(ls -A /etc | wc -l) [cite: 39]
+            echo "La carpeta /etc tiene un total de $total archivos y carpetas." [cite: 39]
+            ;;
+        3)
+            echo "Usuarios creados en el sistema operativo:" [cite: 40]
+            cut -d: -f1 /etc/passwd [cite: 40]
+            ;;
+        4)
+            echo "Saliendo... ¡Hasta luego!" [cite: 41]
+            break [cite: 42]
+            ;;
+        *)
+            echo "Opción no válida. Intente de nuevo."
+            ;;
+    esac
+    echo ""
+done
